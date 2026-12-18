@@ -103,3 +103,16 @@ test("Our Office is linked in the footer and the office page carries no retired 
   assert.ok((html.match(/href="\/office\/"/g) || []).length >= 1, "footer links to /office/");
   assert.doesNotMatch(html, OLD_PHONE);
 });
+
+// ── Office doubles as the Tempe location page ──
+test("office page works as the Tempe location page: local title, directions, map and full address", () => {
+  const html = page("office/index.html");
+  const title = html.match(/<title>([^<]+)<\/title>/)[1];
+  assert.match(title, /Tempe/);
+  assert.ok(title.length <= 62, `title is ${title.length} chars`);
+  assert.match(html, /<h2 id="where-heading">Where we are in Tempe<\/h2>/);
+  for (const from of ["Chandler or Gilbert", "US-60", "Mesa", "ASU"]) assert.ok(html.includes(`From ${from}`) || html.includes(`From the ${from}`), `directions from ${from}`);
+  assert.match(html, /<iframe[^>]+class="contact-map"[^>]+loading="lazy"/);
+  assert.match(html, /2600 E Southern Ave, Suite B1, Tempe, AZ 85282/);
+  assert.match(html, /data-action="directions" data-position="where"/);
+});

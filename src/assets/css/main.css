@@ -521,6 +521,10 @@ main { padding-top: calc(72px + var(--banner-h)); }
   content: '✓'; position: absolute; left: 0; top: 0;
   color: var(--gold); font-weight: 700;
 }
+/* Inside .prose, `.prose ul li` (disc bullets) outranks `.checklist li`, which
+   drew a disc on top of every gold check. Restore the checklist look there. */
+.prose ul.checklist { margin-left: 0; }
+.prose ul.checklist li { list-style: none; padding-left: 28px; }
 
 /* ── Callout box ── */
 .callout-box {
