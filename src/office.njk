@@ -1,7 +1,13 @@
 ---
 layout: layouts/base.njk
 title: "Take a Look Around Our Tempe Dental Office"
-description: "See inside 3rd Set Smiles before you visit — our Tempe, AZ dental office entrance, modern treatment rooms, and private consultation space. Book online with Dr. Matthew Phillips."
+# Location page, modeled on what ranks for "dentist tempe": Wood Family
+# Dentistry's /our-location/ page holds #3-5 (Semrush, Dec 2026). Landmarks:
+# the building is about a quarter mile from Banner Desert Medical Center with
+# access to the Loop 101 and US-60 (building lease listings), and the site's
+# coordinates sit on Southern Ave between the Loop 101 and Dobson Rd.
+metaTitle: "Tempe Dental Office: Directions & Parking | 3rd Set Smiles"
+description: "Find 3rd Set Smiles on Southern Ave in Tempe, AZ 85282, near the Loop 101 and US-60. Directions from Mesa, Chandler and ASU, parking, hours and photos."
 permalink: /office/
 ogType: website
 ogImage: /assets/office/office-exterior.webp
@@ -15,12 +21,41 @@ breadcrumb:
   <div class="container">
     <div class="breadcrumb"><a href="/">Home</a><span class="sep">›</span>Our Office</div>
     <div class="pill"><span class="pill-text">Take a Look Around</span></div>
-    <h1>See our office <span>before you visit</span></h1>
-    <p class="lede">A calm, modern practice in {{ site.address.locality }}, {{ site.address.regionName }} — easy to find, easy to park. Here's a look inside so your first visit feels familiar.</p>
+    <h1>Our Tempe dental office <span>and how to find us</span></h1>
+    <p class="lede">A calm, modern practice on Southern Avenue in {{ site.address.locality }}, {{ site.address.regionName }}, close to the Loop 101 and US-60, with parking right outside. Here's how to get here and a look inside, so your first visit feels familiar.</p>
     <div class="btn-row">
       {{ bookingCta(booking, "Book Online", { scope: "provider", source: "office", aria: "Book online with " + booking.bookingProviderName + " on Zocdoc" }) }}
       <a href="tel:{{ site.phone.telShort }}" class="btn-outline" data-action="call-office">Call {{ site.phone.display }}</a>
     </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="where-heading">
+  <div class="container-narrow prose fade-in">
+    <h2 id="where-heading">Where we are in {{ site.address.locality }}</h2>
+    <p>3rd Set Smiles is at <strong>{{ site.address.street }}, {{ site.address.locality }}, {{ site.address.region }} {{ site.address.postalCode }}</strong>, in east Tempe on Southern Avenue between the Loop 101 and Dobson Road. We're about a quarter mile from Banner Desert Medical Center, so if you know the hospital, you're almost here.</p>
+    <h3>Getting here</h3>
+    <ul class="checklist">
+      <li><strong>From Chandler or Gilbert:</strong> take the Loop 101 north, exit at Southern Avenue and head east.</li>
+      <li><strong>From the US-60:</strong> exit at Dobson Road, go south to Southern Avenue and turn west.</li>
+      <li><strong>From Mesa:</strong> head west on Southern Avenue toward the Loop 101.</li>
+      <li><strong>From ASU or downtown Tempe:</strong> take Rural Road or McClintock Drive south to Southern Avenue and head east.</li>
+    </ul>
+    <h3>Parking and the entrance</h3>
+    <p>Park right outside the entrance. Look for {{ site.address.suite }} and the <strong>DENTIST</strong> sign; the first photo below shows exactly what the door looks like. We're open {{ site.hours.display }} and closed on weekends.</p>
+    <p class="btn-row" style="margin-top:8px"><a class="btn-primary" href="https://www.google.com/maps/dir/?api=1&destination={{ (site.address.full) | urlencode }}" rel="noopener" data-action="directions" data-position="where">Get Directions</a></p>
+  </div>
+</section>
+
+{# Map: same keyless embed and CSP as the contact page; lazy-loaded for LCP. #}
+<section class="section" style="padding-top:0" aria-label="Map to our Tempe office">
+  <div class="container">
+    <iframe
+      class="contact-map"
+      src="https://www.google.com/maps?q={{ (site.name + ', ' + site.address.full) | urlencode }}&z=15&output=embed"
+      title="Map to {{ site.name }} at {{ site.address.full }}"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
   </div>
 </section>
 
@@ -55,7 +90,8 @@ breadcrumb:
     </ul>
     <p>Most of our care happens under this one roof, from <a href="/services/preventive-care/">cleanings</a> and <a href="/services/dental-fillings/">fillings</a> to <a href="/services/tooth-extractions/">extractions</a>, <a href="/services/dental-implants/">implants</a> and <a href="/services/dentures/">dentures</a>, so you aren't sent across town for the next step. Read more on our <a href="/new-patients/">new patients page</a>.</p>
     <h2>Convenient for the East Valley</h2>
-    <p>Our office on Southern Avenue in {{ site.address.locality }} is an easy drive for patients from Mesa, Chandler, Gilbert, Scottsdale, Ahwatukee and Phoenix. New patients without insurance can start with our <a href="/special-offers/">$49 exam and X-rays</a>.</p>
+    <p>Our office on Southern Avenue in {{ site.address.locality }} is an easy drive for patients from {% set nearby = site.areaServed | reject('equalto', site.address.locality) %}{{ nearby.slice(0, -1) | join(', ') }} and {{ nearby | last }}. New patients without insurance can start with our <a href="/special-offers/">$49 exam and X-rays</a>.</p>
+    <p>Coming from farther away for <a href="/services/dental-implants/">dental implants</a>, <a href="/services/implant-supported-dentures/">snap-on dentures</a> or <a href="/services/all-on-4/">All-on-4</a>? Treatment planning, surgery and your new teeth all happen here, with Dr. Phillips, so the trips you make are the ones that count.</p>
   </div>
 </section>
 
