@@ -7,8 +7,8 @@ permalink: /blog/snap-on-vs-regular-dentures-cost/
 date: 2026-12-18T09:30:00-07:00
 dateUpdated: 2026-12-18T09:30:00-07:00
 authorId: dr-matthew-phillips
-# Pending Dr. Phillips' clinical review (drafted 2026-12-18). Add reviewerName
-# and reviewStatus, as on the other posts, once he approves it.
+reviewerName: Dr. Matthew Phillips, DDS
+reviewStatus: Reviewed and approved for publication
 blogCategory: cost-financing
 tags:
   - blog
