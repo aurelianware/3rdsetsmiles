@@ -32,6 +32,16 @@ faq:
     a: "Yes. Our office at 2600 E Southern Ave in Tempe is a short drive from Mesa, Chandler, Scottsdale, Gilbert and Ahwatukee, and we welcome patients from across the East Valley."
   - q: "What if I've lost bone where the tooth is missing?"
     a: "That's common, especially if the tooth has been missing for a while. A bone graft can rebuild the site so an implant can be placed, and our 3D scan tells us exactly what's needed before we recommend anything."
+eleventyComputed:
+  quickAnswers:
+    - q: "How much does a dental implant cost in Tempe?"
+      a: "You get clear, written pricing at your consultation; with dental insurance, your price follows the fees your plan has contracted with our office. Full-mouth implant packages start at ${{ pricing.fullMouth[1].price | priceFormat }} for both arches, including extractions and IV sedation."
+    - q: "How long does the implant process take?"
+      a: "Most cases take 3 to 6 months from extraction to final crown, and most of that is healing time. Placing a single implant usually takes under an hour."
+    - q: "Can a tooth be pulled and an implant placed the same day?"
+      a: "Sometimes, when the tooth isn't infected and there are no added risk factors such as smoking or diabetes. A 3D (CBCT) scan at your consultation shows whether same-day placement or a staged plan is safer."
+    - q: "Who places and restores the implant?"
+      a: "Dr. Matthew Phillips, DDS, does both at our office in {{ site.address.locality }}, {{ site.address.region }}, so you don't pay a second office to finish the work."
 ---
 
 <h2>What a dental implant actually is</h2>
