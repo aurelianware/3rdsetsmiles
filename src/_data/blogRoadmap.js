@@ -87,4 +87,28 @@ module.exports = [
     stage: "Drafted",
     patientQuestion: "Do my wisdom teeth actually need to come out, and what does recovery involve?",
   },
+  {
+    title: "How Long Do Dentures Last?",
+    slug: "how-long-do-dentures-last",
+    category: "dentures",
+    priority: "High",
+    stage: "Drafted",
+    patientQuestion: "When do my dentures need a reline, and when do I need new ones?",
+  },
+  {
+    title: "Snap-On vs Regular Dentures: Cost and Comfort",
+    slug: "snap-on-vs-regular-dentures-cost",
+    category: "cost-financing",
+    priority: "High",
+    stage: "Drafted",
+    patientQuestion: "Is a snap-on denture worth the extra cost?",
+  },
+  {
+    title: "Eating With New Dentures",
+    slug: "eating-with-new-dentures",
+    category: "dentures",
+    priority: "Medium",
+    stage: "Drafted",
+    patientQuestion: "What can I eat with new dentures, and when does it get easier?",
+  },
 ];
