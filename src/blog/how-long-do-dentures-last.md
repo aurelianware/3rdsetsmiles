@@ -2,7 +2,7 @@
 layout: layouts/blog-post.njk
 title: "How Long Do Dentures Last? Relines, Repairs and When to Replace Them"
 metaTitle: "How Long Do Dentures Last? Relines & Replacement | Tempe"
-description: "Most dentures last about 7 to 10 years, with a reline every year or two. The signs yours needs a reline, a repair or replacing."
+description: "Most dentures last about 7 to 10 years, with a reline every year or two. Here's how to tell whether yours needs a reline, a repair or replacing."
 permalink: /blog/how-long-do-dentures-last/
 date: 2026-12-18T09:00:00-07:00
 dateUpdated: 2026-12-18T09:00:00-07:00
