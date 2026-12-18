@@ -5,7 +5,7 @@
    ============================================================================ #}
 {% from "partials/booking-cta.njk" import bookingCta %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang or 'en' }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -36,7 +36,7 @@
   <meta property="og:description" content="{{ description }}">
   <meta property="og:url" content="{{ page.url | absUrl(site.domain) }}">
   <meta property="og:image" content="{{ (ogImage or site.ogImage) | absUrl(site.domain) }}">
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content="{{ ogLocale or 'en_US' }}">
 
   {# Twitter Card #}
   <meta name="twitter:card" content="summary_large_image">
@@ -92,6 +92,7 @@
       "name": {{ site.dentist.name | dump | safe }},
       "honorificSuffix": {{ site.dentist.credential | dump | safe }},
       "jobTitle": "Dentist",
+      "knowsLanguage": {{ site.dentist.languages | dump | safe }},
       "url": {{ (site.domain + "/about/") | dump | safe }}
     },
     "areaServed": [

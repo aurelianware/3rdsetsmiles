@@ -26,7 +26,9 @@
   },
   "dentist": {
     "name": "Dr. Matthew Phillips",
-    "credential": "DDS"
+    "credential": "DDS",
+    "languages": ["English", "Spanish"],
+    "languagesNote": "Dr. Phillips speaks fluent Spanish (confirmed by Mark 2026-12-18)."
   },
   "priceRange": "$$",
   "paymentAccepted": "Dental Insurance (PPO), Cherry Financing, In-house Payment Plans",

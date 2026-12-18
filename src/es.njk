@@ -1,0 +1,91 @@
+---
+layout: layouts/base.njk
+lang: es
+ogLocale: es_US
+title: "Dentista en Tempe que habla español"
+# Spanish landing page. Dr. Phillips speaks fluent Spanish (Mark, 2026-12-18).
+# Demand (Semrush US, Dec 2026): "spanish speaking dentist near me" ~170/mo,
+# "dentista que hable español" ~110/mo, "dentista de emergencia cerca de mi"
+# ~140/mo, all low difficulty. Every price and fact below is one the English
+# site already publishes; prices come from pricing.json and NAP from site.json.
+# Not yet confirmed: whether the front desk also speaks Spanish, so the page
+# promises Spanish from Dr. Phillips only. He lived in Costa Rica for two years
+# (Mark, 2026-12-18).
+metaTitle: "Dentista en Tempe que habla español | 3rd Set Smiles"
+description: "El Dr. Matthew Phillips habla español: dentaduras, implantes, extracciones y emergencias en Tempe, AZ. Examen y radiografías por $49 sin seguro."
+permalink: /es/
+ogType: website
+breadcrumb:
+  - { label: "Inicio", url: "/" }
+  - { label: "En español", url: "/es/" }
+---
+{% from "partials/booking-cta.njk" import bookingCta %}
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="/">Inicio</a><span class="sep">›</span>En español</div>
+    <div class="pill"><span class="pill-text">Se habla español</span></div>
+    <h1>Dentista en Tempe <span>que habla español</span></h1>
+    <p class="lede">El Dr. Matthew Phillips habla español con fluidez; vivió dos años en Costa Rica. En su consulta le explica su diagnóstico, sus opciones y los precios en español, sin prisas y sin presión.</p>
+    <div class="btn-row">
+      <a href="tel:{{ site.phone.tel }}" class="btn-primary" data-action="call-es">Llame al {{ site.phone.display }}</a>
+      {{ bookingCta(booking, "Reservar en línea", { class: "btn-outline", source: "es", aria: "Reservar en línea con el Dr. Matthew Phillips en Zocdoc (formulario en inglés)" }) }}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container-narrow prose fade-in">
+    <h2>Un solo dentista, de principio a fin</h2>
+    <p>3rd Set Smiles es una clínica privada con un solo dentista, el Dr. Matthew Phillips, DDS, veterano del Ejército de EE. UU. Usted lo ve a él en cada cita. Él hace la cirugía de implantes, las extracciones y las dentaduras aquí mismo en Tempe, así que no tiene que ir a otra oficina para terminar su tratamiento.</p>
+
+    <h2>Precios publicados</h2>
+    <p>Todos los precios de boca completa incluyen la parte de arriba y la de abajo, todas las extracciones y la sedación intravenosa.</p>
+    <ul class="checklist">
+      <li><strong>Dentaduras inmediatas (sin implantes):</strong> ${{ pricing.fullMouth[0].price | priceFormat }}, colocadas el mismo día en que se sacan los dientes, con 2 rebases incluidos.</li>
+      <li><strong>Dentadura de abajo sobre 2 implantes, con dentadura normal arriba:</strong> ${{ pricing.fullMouth[1].price | priceFormat }}.</li>
+      <li><strong>Dentaduras de arriba y de abajo sobre 4 implantes cada una:</strong> ${{ pricing.fullMouth[2].price | priceFormat }}.</li>
+      <li><strong>All-on-4 (dientes fijos arriba y abajo):</strong> ${{ pricing.fullMouth[3].price | priceFormat }}.</li>
+      <li><strong>Extracciones simples:</strong> desde $149 por diente.</li>
+      <li><strong>Visita de emergencia:</strong> $59, con examen y la radiografía necesaria.</li>
+      <li><strong>Pacientes nuevos sin seguro:</strong> examen completo y radiografías por $49; con limpieza, $99 en total.</li>
+    </ul>
+    <p>Para un implante individual, le damos un precio por escrito en su consulta. Si tiene seguro dental, su precio sigue las tarifas que su plan tiene con nuestra oficina.</p>
+
+    <h2>Lo que hacemos</h2>
+    <ul class="checklist">
+      <li><strong>Dentaduras:</strong> completas, parciales e inmediatas. <a href="/services/dentures/" hreflang="en">Más información (en inglés)</a></li>
+      <li><strong>Dentaduras sobre implantes</strong> que se ajustan a presión y no se mueven al comer. <a href="/services/implant-supported-dentures/" hreflang="en">Más información (en inglés)</a></li>
+      <li><strong>Implantes dentales y All-on-4.</strong> <a href="/services/dental-implants/" hreflang="en">Más información (en inglés)</a></li>
+      <li><strong>Extracciones</strong>, incluidas las muelas del juicio. <a href="/services/tooth-extractions/" hreflang="en">Más información (en inglés)</a></li>
+      <li><strong>Limpiezas, empastes, coronas</strong> y cuidado dental para toda la familia.</li>
+    </ul>
+
+    <h2>¿Tiene dolor o hinchazón?</h2>
+    <p>Llame o envíe un mensaje de texto al <a href="tel:{{ site.phone.tel }}" data-action="call-es">{{ site.phone.display }}</a> lo antes posible. Atendemos emergencias el mismo día cuando hay un espacio disponible.</p>
+    <p><strong>Llame al 911 o vaya a la sala de emergencias</strong> si tiene hinchazón en la cara que le afecta la respiración o la vista, sangrado que no para, una posible fractura de la mandíbula o cualquier lesión grave.</p>
+
+    <h2>Seguro y formas de pago</h2>
+    <p>Aceptamos la mayoría de los planes dentales PPO y le ayudamos a entender sus beneficios. También ofrecemos financiamiento con Cherry y planes de pago en la oficina. Si es veterano y no tiene seguro dental, pregunte por nuestro descuento para veteranos.</p>
+
+    <h2>Cómo llegar</h2>
+    <p><strong>{{ site.address.full }}</strong>. Estamos en Southern Avenue, entre la Loop 101 y Dobson Road, a un cuarto de milla del hospital Banner Desert Medical Center. Hay estacionamiento frente a la entrada. Abrimos de lunes a viernes, de {{ site.hours.weekdays }}.</p>
+    <p class="btn-row" style="margin-top:8px">
+      <a class="btn-primary" href="https://www.google.com/maps/dir/?api=1&destination={{ (site.address.full) | urlencode }}" rel="noopener" data-action="directions" data-position="es">Cómo llegar</a>
+      <a class="btn-outline btn-outline-dark" href="/office/" hreflang="en">Fotos de la oficina (en inglés)</a>
+    </p>
+  </div>
+</section>
+
+<section class="section cta-banner">
+  <div class="container">
+    <div class="fade-in">
+      <h2>Haga su cita</h2>
+      <p>Llámenos o envíe un mensaje de texto. En su consulta, el Dr. Phillips le atiende en español. La reservación en línea se hace en Zocdoc, en inglés.</p>
+      <div class="btn-row">
+        <a href="tel:{{ site.phone.tel }}" class="btn-primary" data-action="call-es-final">Llame al {{ site.phone.display }}</a>
+        {{ bookingCta(booking, "Reservar en línea", { class: "btn-outline", source: "es", aria: "Reservar en línea con el Dr. Matthew Phillips en Zocdoc (formulario en inglés)" }) }}
+      </div>
+    </div>
+  </div>
+</section>
