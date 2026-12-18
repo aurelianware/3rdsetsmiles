@@ -49,8 +49,8 @@ Our prices cover both upper and lower arches and include all extractions and IV 
 
 ## The Short Version
 
-- All-on-4 or All-on-X is fixed: you do not remove it at home.
-- Implant-supported dentures are removable: they snap onto implants and are removed daily for cleaning.
+- [All-on-4 or All-on-X](/services/all-on-4/) is fixed: you do not remove it at home.
+- [Implant-supported dentures](/services/implant-supported-dentures/) are removable: they snap onto implants and are removed daily for cleaning.
 - Both can dramatically improve chewing and confidence compared with a loose traditional denture.
 
 ## How They Feel in Daily Life
