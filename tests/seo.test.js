@@ -178,3 +178,22 @@ test("no page shows escaped HTML (e.g. a link inside an FAQ answer printed as te
   const dentures = page("services/dentures/index.html");
   assert.match(dentures, /<div class="faq-answer"><p>[^<]*<a href='\/insurance-financing\/'>insurance &amp; financing<\/a>/);
 });
+
+test("Spanish page is marked Spanish, carries real prices, and is linked from every page", () => {
+  const html = page("es/index.html");
+  assert.match(html, /<html lang="es">/);
+  assert.match(html, /<meta property="og:locale" content="es_US">/);
+  const title = html.match(/<title>([^<]+)<\/title>/)[1];
+  assert.match(title, /Tempe/); assert.match(title, /español/);
+  assert.ok(title.length <= 62, `title is ${title.length} chars`);
+  for (const price of ["$9,999", "$12,000", "$18,000", "$35,000", "$59", "$49"]) assert.ok(html.includes(price), price);
+  assert.match(html, /911/);
+  assert.doesNotMatch(html, /\{\{|\{%/);
+  // English pages keep lang="en" and link to /es/ from the footer.
+  const home = page("index.html");
+  assert.match(home, /<html lang="en">/);
+  assert.match(home, /href="\/es\/"/);
+  // Dr. Phillips' languages appear in the practice JSON-LD.
+  const ld = [...home.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+  assert.deepEqual(ld.find((o) => o["@type"] === "Dentist").founder.knowsLanguage, ["English", "Spanish"]);
+});
