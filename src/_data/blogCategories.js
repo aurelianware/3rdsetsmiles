@@ -15,6 +15,11 @@ module.exports = [
     blurb: "Simple and surgical extraction guidance, healing expectations, and complication prevention.",
   },
   {
+    key: "dentures",
+    label: "Dentures & Snap-On Dentures",
+    blurb: "Living with dentures: fit, relines, eating, and when snap-on dentures make sense.",
+  },
+  {
     key: "cost-financing",
     label: "Cost & Treatment Planning",
     blurb: "Clear frameworks for comparing options, timelines, and payment pathways.",
