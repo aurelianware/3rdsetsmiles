@@ -115,4 +115,6 @@ test("office page works as the Tempe location page: local title, directions, map
   assert.match(html, /<iframe[^>]+class="contact-map"[^>]+loading="lazy"/);
   assert.match(html, /2600 E Southern Ave, Suite B1, Tempe, AZ 85282/);
   assert.match(html, /data-action="directions" data-position="where"/);
+  for (const landmark of ["Friendship Village Tempe", "Mesa Community College", "Fiesta District", "Dobson High School", "Banner Desert Medical Center", "ASU"])
+    assert.ok(html.includes(landmark), `names nearby landmark ${landmark}`);
 });
