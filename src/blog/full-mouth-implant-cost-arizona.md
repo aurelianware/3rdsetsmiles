@@ -45,9 +45,9 @@ For comparison, immediate dentures with no implants are ${{ pricing.fullMouth[0]
 
 The phrase covers a range of plans, and each has a different cost structure:
 
-- **A single fixed full-arch** (one jaw) — often called All-on-4 or All-on-X.
+- **A single fixed full-arch** (one jaw) — often called [All-on-4 or All-on-X](/services/all-on-4/).
 - **Both arches** (upper and lower) fixed — roughly double the surgical and prosthetic work.
-- **Implant-supported removable dentures** — fewer implants, a removable prosthesis, typically lower cost.
+- **[Implant-supported removable dentures](/services/implant-supported-dentures/)** — fewer implants, a removable prosthesis, typically lower cost.
 - **Individual implants replacing individual teeth** — priced per implant and crown.
 
 Before comparing dollar figures, confirm that each estimate is describing the same scope. A quote for one arch and a quote for two arches are not comparable, even for the same patient.
