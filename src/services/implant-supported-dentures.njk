@@ -26,6 +26,16 @@ faq:
     a: "Most patients do well with two to four implants per arch. The exact number depends on your bone, your bite, and the type of attachment system you choose."
   - q: "Will the denture still feel like a denture?"
     a: "It will look like a denture but feel dramatically more secure. No slipping while eating, no need for adhesives, and far less coverage of the roof of your mouth on upper dentures."
+eleventyComputed:
+  quickAnswers:
+    - q: "How much do snap-on implant dentures cost in Tempe?"
+      a: "${{ pricing.fullMouth[1].price | priceFormat }} for a lower denture that snaps onto 2 implants with a regular upper denture, or ${{ pricing.fullMouth[2].price | priceFormat }} for snap-on upper and lower dentures on 4 implants each. Both prices include all extractions and IV sedation."
+    - q: "How many implants does a snap-on denture need?"
+      a: "Usually 2 to 4 implants per arch, depending on your bone, your bite and the attachment system chosen."
+    - q: "Do you take a snap-on denture out?"
+      a: "Yes. You remove it daily for cleaning, but while it's in, it clips onto the implants, so it doesn't slip when you eat and needs no adhesive."
+    - q: "Who does the treatment?"
+      a: "Dr. Matthew Phillips, DDS, plans, places and fits snap-on implant dentures at our office in {{ site.address.locality }}, {{ site.address.region }}. The consultation, with an exam and 3D (CBCT) scan, is free."
 ---
 
 <h2>What an implant-supported denture is</h2>

@@ -50,3 +50,23 @@ test("homepage, services hub, footer and related posts link to both pages", () =
   const footer = page("contact/index.html").split('<footer class="site-footer">')[1];
   assert.ok(footer.includes('href="/services/dentures/"') && footer.includes('href="/services/dental-implants/"'));
 });
+
+test("implant, snap-on denture, All-on-4 and emergency pages lead with quick answers that carry real prices", () => {
+  const expect = {
+    "services/dental-implants/index.html": [/How long does the implant process take\?/, /\$12,000/],
+    "services/implant-supported-dentures/index.html": [/\$12,000/, /\$18,000/],
+    "services/all-on-4/index.html": [/\$35,000/, /href="\/services\/implant-supported-dentures\/"/],
+    "services/emergency-dentistry/index.html": [/\$59/, /Call 911/],
+  };
+  for (const [file, patterns] of Object.entries(expect)) {
+    const html = page(file);
+    const hero = html.indexOf('<section class="page-hero">');
+    const qa = html.indexOf('<section class="section-tight section-cream quick-answers-section"');
+    const body = html.indexOf('<section class="section">', hero);
+    assert.ok(hero > -1 && qa > hero && qa < body, `${file}: quick answers sit between the hero and the page copy`);
+    const block = html.slice(qa, html.indexOf("</section>", qa));
+    assert.ok((block.match(/<dt>/g) || []).length >= 3, `${file}: at least three quick answers`);
+    assert.doesNotMatch(block, /\{\{|\{%/, `${file}: no unrendered template tags`);
+    for (const re of patterns) assert.match(block, re, `${file}: ${re}`);
+  }
+});

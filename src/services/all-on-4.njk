@@ -37,6 +37,16 @@ faq:
     a: "Coverage varies by plan. Some benefits may apply to parts of treatment, while others may not. The practice can help review available benefits, but coverage is not guaranteed."
   - q: "How do I start?"
     a: "Schedule a free implant consultation. Dr. Matthew Phillips can discuss your goals, examine your mouth, review appropriate imaging, and explain which fixed or removable options may fit your situation."
+eleventyComputed:
+  quickAnswers:
+    - q: "How much does All-on-4 cost in Tempe?"
+      a: "${{ pricing.fullMouth[3].price | priceFormat }} for All-on-4 fixed teeth on both upper and lower arches, including all extractions and IV sedation. Your exact price comes from a written treatment plan after your consultation and 3D scan."
+    - q: "Are All-on-4 teeth fixed or removable?"
+      a: "Fixed: only the dental team removes them. If you'd prefer teeth you take out to clean, <a href=\"/services/implant-supported-dentures/\">snap-on implant dentures</a> start at ${{ pricing.fullMouth[1].price | priceFormat }} for both arches."
+    - q: "How long does full-arch treatment take?"
+      a: "Evaluation and digital planning come first. When appropriate, implants and fixed temporary teeth go in during one surgical phase; healing commonly takes several months before the final teeth."
+    - q: "Who does the treatment?"
+      a: "Dr. Matthew Phillips, DDS, handles both the implant surgery and the replacement teeth at our office in {{ site.address.locality }}, {{ site.address.region }}. The consultation is free."
 ---
 
 <h2>When replacing one tooth at a time may not be enough</h2>

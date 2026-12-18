@@ -38,6 +38,28 @@ layout: layouts/base.njk
   </div>
 </section>
 
+{# Quick answers: three or four one-to-two-sentence answers to the questions
+   people search most, shown right under the hero. Each answer stands on its own
+   so search and AI answer features (Google AI Overviews / AI Mode) can quote it
+   whole. Set via `eleventyComputed.quickAnswers` in front matter so answers can
+   read prices from pricing.json and contact details from site.json. Not wrapped
+   in .fade-in: it must be readable without JavaScript, like the hero. #}
+{% if quickAnswers and quickAnswers.length %}
+<section class="section-tight section-cream quick-answers-section" aria-labelledby="quick-answers-heading">
+  <div class="container-narrow">
+    <h2 id="quick-answers-heading" class="quick-answers-heading">Quick answers</h2>
+    <dl class="quick-answers">
+      {% for item in quickAnswers %}
+      <div class="quick-answer">
+        <dt>{{ item.q }}</dt>
+        <dd>{{ item.a | safe }}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+{% endif %}
+
 <section class="section">
   <div class="container-narrow prose fade-in">
     {{ content | safe }}
