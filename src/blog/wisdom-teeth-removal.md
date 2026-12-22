@@ -25,7 +25,7 @@ relatedServiceLinks:
   - { label: "Wisdom teeth removal in Tempe", url: "/services/wisdom-teeth-removal/" }
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
   - { label: "Sedation dentistry", url: "/services/sedation-dentistry/" }
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
 ---
 
 Wisdom teeth have a way of becoming a topic right when life is busiest — a dull ache during finals, a tender spot that flares up over a break. If you're weighing whether yours need to come out, the good news is that this is one of the most routine procedures in dentistry, and a little planning makes it far easier. Here's a clear, no-drama guide for patients here in Tempe and across the East Valley. If you already know you want an evaluation, see our [wisdom tooth extraction in Tempe](/services/wisdom-teeth-removal/) page for the free consult and panoramic X-ray.

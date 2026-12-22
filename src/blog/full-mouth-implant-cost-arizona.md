@@ -22,7 +22,7 @@ breadcrumb:
   - { label: "Blog", url: "/blog/" }
   - { label: "Full-Mouth Implant Cost in Arizona", url: "/blog/full-mouth-implant-cost-arizona/" }
 relatedServiceLinks:
-  - { label: "All-on-4 / All-on-X service overview", url: "/services/all-on-4/" }
+  - { label: "All-on-4 dental implants in Tempe", url: "/services/all-on-4/" }
   - { label: "Dental implants", url: "/services/dental-implants/" }
   - { label: "Insurance & financing", url: "/insurance-financing/" }
 ---

@@ -20,7 +20,7 @@ breadcrumb:
   - { label: "Dry Socket Prevention & Symptoms", url: "/blog/dry-socket-prevention-and-symptoms/" }
 relatedServiceLinks:
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
   - { label: "Preventive care & cleanings", url: "/services/preventive-care/" }
 ---
 

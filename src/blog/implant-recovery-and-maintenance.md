@@ -24,7 +24,7 @@ breadcrumb:
   - { label: "Implant Recovery & Maintenance", url: "/blog/implant-recovery-and-maintenance/" }
 relatedServiceLinks:
   - { label: "Dental implants", url: "/services/dental-implants/" }
-  - { label: "All-on-4 / All-on-X service overview", url: "/services/all-on-4/" }
+  - { label: "All-on-4 dental implants in Tempe", url: "/services/all-on-4/" }
   - { label: "Preventive care & cleanings", url: "/services/preventive-care/" }
 ---
 

@@ -22,7 +22,7 @@ breadcrumb:
   - { label: "Blog", url: "/blog/" }
   - { label: "Emergency Dentist vs. Emergency Room", url: "/blog/emergency-dentist-vs-emergency-room/" }
 relatedServiceLinks:
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
   - { label: "Gum disease treatment", url: "/services/gum-disease-treatment/" }
 ---
@@ -81,4 +81,4 @@ Emergency rooms are built for medical emergencies and priced accordingly. For a 
 
 Ask yourself one question: **is this a breathing, bleeding, or spreading-infection emergency?** If yes, go to the ER or call 911. If no, call a dentist promptly — the sooner you are seen, the more options you usually have.
 
-If you are in the Tempe area and having a dental emergency, [call us](/services/emergency-dentistry/) — we keep time available for urgent problems and can advise you on the safest next step.
+If you need an [emergency dentist in Tempe](/services/emergency-dentistry/), call [{{ site.phone.display }}](tel:{{ site.phone.telShort }}) — we keep time available for urgent problems and can advise you on the safest next step.
