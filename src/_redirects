@@ -1,4 +1,7 @@
-/patient-resources              /new-patients/   301
+# Sources need the trailing slash: functions/_middleware.js adds it before these
+# rules run, and they match exactly, so a slashless source never fires.
+/patient-resources/             /new-patients/   301
+/about-us/meet-our-doctor/      /about/          301
 /services/root-canal-therapy    /services/       301
 
 # Legacy /our-services/<category>/<service>/ URL scheme (pre-redesign, still
