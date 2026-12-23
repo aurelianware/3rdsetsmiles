@@ -325,7 +325,8 @@ this build do not (and cannot) do them:
 /accessibility
 ```
 
-`/patient-resources` is 301-redirected to `/new-patients/`. `/hero-demo` and
+`/patient-resources` is 301-redirected to `/new-patients/`, and
+`/about-us/meet-our-doctor` to `/about/`. `/hero-demo` and
 `/hero-demo/*` (test pages from the previous site) have no production route.
 `functions/_middleware.js` answers them with **410 Gone** (the 404 page as the
 body, plus `X-Robots-Tag: noindex`) so Google drops them quickly. They are not

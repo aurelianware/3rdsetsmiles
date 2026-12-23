@@ -82,6 +82,20 @@ test("demo content has no generated production page or redirect", () => {
   assert.throws(() => readFileSync(path.join(root, "_site", "hero-demo", "variation-10", "index.html")));
 });
 
+test("old-site pages forward to their current equivalents, with or without a slash", async () => {
+  const rules = page("_redirects").split("\n").map((line) => line.trim().split(/\s+/));
+  for (const [from, to] of [
+    ["/patient-resources/", "/new-patients/"],
+    ["/about-us/meet-our-doctor/", "/about/"],
+  ]) {
+    assert.deepEqual(rules.find(([source]) => source === from), [from, to, "301"]);
+    assert.ok(page(`${to.slice(1)}index.html`), `${to} exists`);
+    // The middleware adds the slash first, so the slashless URL reaches the same rule.
+    const slashless = await redirected(`https://www.3rdsetsmiles.com${from.slice(0, -1)}`);
+    assert.equal(slashless.headers.get("location"), `https://www.3rdsetsmiles.com${from}`);
+  }
+});
+
 test("retired hero-demo URLs answer 410 Gone in one response, never a redirect", async () => {
   for (const url of [
     "https://www.3rdsetsmiles.com/hero-demo/variation-8",
