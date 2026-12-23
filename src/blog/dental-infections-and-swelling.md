@@ -23,7 +23,7 @@ breadcrumb:
   - { label: "Blog", url: "/blog/" }
   - { label: "Dental Infection & Facial Swelling", url: "/blog/dental-infections-and-swelling/" }
 relatedServiceLinks:
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
   - { label: "Gum disease treatment", url: "/services/gum-disease-treatment/" }
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
 ---
@@ -78,4 +78,4 @@ Antibiotics may be part of care, but they manage the infection temporarily — t
 
 Take dental infections seriously. If there's swelling that affects breathing or swallowing, spreads toward the eye or neck, or comes with high fever, treat it as a medical emergency — ER or 911. For a painful tooth, gum boil, or localized swelling without those red flags, see a dentist promptly; the infection needs the source treated, not just the pain masked.
 
-If you're in the Tempe area and worried about an infection, [contact us](/services/emergency-dentistry/) right away and we'll help you determine the safest next step.
+If you're worried about an infection, see our [emergency dentist in Tempe](/services/emergency-dentistry/) page or call [{{ site.phone.display }}](tel:{{ site.phone.telShort }}) right away and we'll help you determine the safest next step.

@@ -21,7 +21,7 @@ breadcrumb:
 relatedServiceLinks:
   - { label: "Snap-on implant dentures", url: "/services/implant-supported-dentures/" }
   - { label: "Dentures in Tempe", url: "/services/dentures/" }
-  - { label: "All-on-4 / All-on-X", url: "/services/all-on-4/" }
+  - { label: "All-on-4 dental implants in Tempe", url: "/services/all-on-4/" }
 ---
 
 A regular denture costs less up front. A snap-on denture costs more because it adds implants, and in exchange it stays put when you eat and talk. At 3rd Set Smiles in Tempe, the difference for both arches is **${{ pricing.fullMouth[0].price | priceFormat }}** for immediate dentures with no implants, versus **${{ pricing.fullMouth[1].price | priceFormat }}** for a snap-on lower denture with a regular upper. Both prices include all extractions and IV sedation.

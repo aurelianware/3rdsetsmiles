@@ -22,7 +22,7 @@ breadcrumb:
   - { label: "Blog", url: "/blog/" }
   - { label: "Severe Tooth Pain After Hours", url: "/blog/severe-tooth-pain-after-hours/" }
 relatedServiceLinks:
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
   - { label: "Preventive care & cleanings", url: "/services/preventive-care/" }
 ---

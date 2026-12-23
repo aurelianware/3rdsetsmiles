@@ -14,10 +14,10 @@ function read(file) {
 
 test("full-arch landing page has intentional metadata and one patient-first H1", () => {
   const html = read("services/all-on-4/index.html");
-  assert.match(html, /<title>Full-Arch Dental Implants in Tempe, AZ \| 3rd Set Smiles<\/title>/);
+  assert.match(html, /<title>All-on-4 Dental Implants in Tempe, AZ \| 3rd Set Smiles<\/title>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/www\.3rdsetsmiles\.com\/services\/all-on-4\/">/);
   assert.equal((html.match(/<h1[ >]/g) || []).length, 1);
-  assert.match(html, /<h1>Full-Arch Dental Implants <span>in Tempe<\/span><\/h1>/);
+  assert.match(html, /<h1>All-on-4 Dental Implants <span>in Tempe, AZ<\/span><\/h1>/);
   assert.match(html, /many teeth are missing or failing/i);
 });
 

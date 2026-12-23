@@ -22,7 +22,7 @@ breadcrumb:
   - { label: "Blog", url: "/blog/" }
   - { label: "All-on-4 vs Implant-Supported Dentures", url: "/blog/all-on-4-vs-implant-supported-dentures/" }
 relatedServiceLinks:
-  - { label: "All-on-4 / All-on-X service overview", url: "/services/all-on-4/" }
+  - { label: "All-on-4 dental implants in Tempe", url: "/services/all-on-4/" }
   - { label: "Implant-supported dentures", url: "/services/implant-supported-dentures/" }
   - { label: "Dentures and partials", url: "/services/dentures/" }
 ---

@@ -21,7 +21,7 @@ breadcrumb:
 relatedServiceLinks:
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
   - { label: "Dental implants", url: "/services/dental-implants/" }
-  - { label: "Emergency dentistry", url: "/services/emergency-dentistry/" }
+  - { label: "Emergency dentist in Tempe", url: "/services/emergency-dentistry/" }
 ---
 
 If you've been told you need a tooth removed, you may have heard the words "simple" or "surgical" extraction and wondered what actually separates them. The short answer: it's about how the tooth is accessed and removed, not about how serious the situation is. Both are routine, both are done with your comfort in mind — they just differ in technique and, sometimes, in recovery.

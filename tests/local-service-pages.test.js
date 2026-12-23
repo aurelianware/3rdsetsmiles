@@ -51,12 +51,13 @@ test("homepage, services hub, footer and related posts link to both pages", () =
   assert.ok(footer.includes('href="/services/dentures/"') && footer.includes('href="/services/dental-implants/"'));
 });
 
-test("implant, snap-on denture, All-on-4 and emergency pages lead with quick answers that carry real prices", () => {
+test("implant, snap-on denture, All-on-4, emergency and cosmetic pages lead with quick answers built from published facts", () => {
   const expect = {
     "services/dental-implants/index.html": [/How long does the implant process take\?/, /\$12,000/],
     "services/implant-supported-dentures/index.html": [/\$12,000/, /\$18,000/],
     "services/all-on-4/index.html": [/\$35,000/, /href="\/services\/implant-supported-dentures\/"/],
     "services/emergency-dentistry/index.html": [/\$59/, /Call 911/],
+    "services/cosmetic-dentistry/index.html": [/How long does cosmetic treatment take\?/, /href="\/services\/veneers\/"/],
   };
   for (const [file, patterns] of Object.entries(expect)) {
     const html = page(file);

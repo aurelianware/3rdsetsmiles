@@ -25,7 +25,7 @@ breadcrumb:
 relatedServiceLinks:
   - { label: "Dental implants in Tempe", url: "/services/dental-implants/" }
   - { label: "Dentures in Tempe", url: "/services/dentures/" }
-  - { label: "All-on-4 / All-on-X service overview", url: "/services/all-on-4/" }
+  - { label: "All-on-4 dental implants in Tempe", url: "/services/all-on-4/" }
   - { label: "Tooth extractions", url: "/services/tooth-extractions/" }
 ---
 
